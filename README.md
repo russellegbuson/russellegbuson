@@ -1,7 +1,7 @@
 ## Hi there, I'm Russell 👋
-# I am a computer science student at CUNY Lehman College, with a concentration in Artificial Intelligence and Machine Learning. 
+ I am a computer science student at CUNY Lehman College, with a concentration in Artificial Intelligence and Machine Learning. 
 
-# Languages: Java, python
+ Languages: Java, python
 
 <!--
 **russellegbuson/russellegbuson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
